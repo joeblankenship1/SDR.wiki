@@ -20,6 +20,7 @@ username@kali:~$
 ```
 
 Add the following line to /etc/apt/sources.list
+
 `deb http://http.kali.org/kali kali main non-free contrib`
 
 Reference: http://docs.kali.org/general-use/kali-linux-sources-list-repositories
