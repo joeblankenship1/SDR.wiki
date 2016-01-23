@@ -31,3 +31,12 @@ Now you can install the metapackage with:
 username@kali:~$ apt-get update
 username@kali:~$ apt-get dist-upgrade
 username@kali:~$ apt-get install kali-linux-sdr
+
+If you dont' have the kali repositories, here are the lines for the sources.list (as of 23 Jan 2016):
+
+deb http://http.kali.org/kali sana main non-free contrib
+deb-src http://http.kali.org/kali sana main non-free contrib
+
+deb http://security.kali.org/kali-security/ sana/updates main contrib non-free
+deb-src http://security.kali.org/kali-security/ sana/updates main contrib non-free
+
